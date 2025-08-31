@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="overlay">
+        <div class="paper-container">
+            <img src="/images/paper.png" alt="Paper Image" class="paper-bg">
+            <div class="paper-content">
+                <header>
+                    <h1>Sign In</h1>
+                </header>
+                <form class="signup-form" method="POST" action="/login">
+                    <div class="form-group">
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label><br>
+                        <input type="password" id="password" name="password" required>
+                    </div>
+                    <button type="submit" class="btn">Sign In</button>
+                </form>
+                <div style="margin-top:20px;">
+                    <a href="/" class="btn">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
